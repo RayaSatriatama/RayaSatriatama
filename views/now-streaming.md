@@ -22,6 +22,6 @@ I work on speech recognition, retrieval-augmented generation, and security autom
 
 ### Ratings
 
-<a href="https://github.com/RayaSatriatama?tab=overview"><img src="art/activity.svg" width="100%" alt="123 Project commits in the last 365 days"></a>
+<a href="https://github.com/RayaSatriatama?tab=overview"><img src="art/activity.svg" width="100%" alt="182 Contributions in the last 365 days"></a>
 
-<img src="art/planets.svg" width="100%" alt="Primary language by project">
+<img src="art/planets.svg" width="100%" alt="Language bytes">

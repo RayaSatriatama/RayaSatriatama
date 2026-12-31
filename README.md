@@ -4,7 +4,7 @@ I work on speech recognition, retrieval-augmented generation, and security autom
 
 [Portfolio](https://alikakafruits.my.canva.site/raya-satriatama-portofolio) · [LinkedIn](https://linkedin.com/in/rayasatriatama/) · [Kaggle](https://www.kaggle.com/mrayasatriatama) · [Email](mailto:rayasatriatama5@gmail.com)
 
-<a href="#languages"><img src="views/art/solar.svg" width="100%" alt="Languages in orbit • Primary language by project"></a>
+<a href="#languages"><img src="views/art/solar.svg" width="100%" alt="Languages in orbit • Language bytes"></a>
 
 ### Languages
 
@@ -59,7 +59,7 @@ Statistical analysis and data exploration alongside Python and SQL.
 
 <p align="center"><a href="https://github.com/RayaSatriatama/Remote-Item-Request-System-with-MPS-Distribution-MPS-Handli-and-Finger-Count-Detection-Using-OpenCV"><img src="views/art/moon2.svg" width="49%" alt="Remote-Item-Request-System-with-MPS-Distribution-MPS-Handli-and-Finger-Count-Detection-Using-OpenCV — OpenCV hand and finger detection"></a><a href="https://github.com/RayaSatriatama/IoT-Trashcan"><img src="views/art/moon3.svg" width="49%" alt="IoT-Trashcan — Fuzzy logic for a smart waste bin"></a></p>
 
-<a href="https://github.com/RayaSatriatama?tab=overview"><img src="views/art/activity.svg" width="100%" alt="123 Project commits in the last 365 days"></a>
+<a href="https://github.com/RayaSatriatama?tab=overview"><img src="views/art/activity.svg" width="100%" alt="182 Contributions in the last 365 days"></a>
 
 <details>
 <summary><b>Repo Galaxy</b> · Explore all public repositories</summary>

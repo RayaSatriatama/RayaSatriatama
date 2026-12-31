@@ -1,4 +1,4 @@
-<a href="#languages"><img src="art/solar.svg" width="100%" alt="Languages in orbit • Primary language by project"></a>
+<a href="#languages"><img src="art/solar.svg" width="100%" alt="Languages in orbit • Language bytes"></a>
 
 <a href="https://github.com/RayaSatriatama"><img src="art/sun.svg" width="100%" alt="Mohammad Raya Satriatama"></a>
 
@@ -10,8 +10,8 @@
 
 ### Languages
 
-<img src="art/planets.svg" width="100%" alt="Primary language by project">
+<img src="art/planets.svg" width="100%" alt="Language bytes">
 
-<a href="https://github.com/RayaSatriatama?tab=overview"><img src="art/activity.svg" width="100%" alt="123 Project commits in the last 365 days"></a>
+<a href="https://github.com/RayaSatriatama?tab=overview"><img src="art/activity.svg" width="100%" alt="182 Contributions in the last 365 days"></a>
 
 [Portfolio](https://alikakafruits.my.canva.site/raya-satriatama-portofolio) · [LinkedIn](https://linkedin.com/in/rayasatriatama/) · [Kaggle](https://www.kaggle.com/mrayasatriatama) · [Email](mailto:rayasatriatama5@gmail.com)
