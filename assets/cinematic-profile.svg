@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 430" width="1280" height="430" role="img" aria-labelledby="title desc">
+<title id="title">Raya Satriatama — 2026 portfolio</title><desc id="desc">Cinematic deep-space cover. Mohammad Raya Satriatama, software engineering, AI and machine learning, data science. Original orbital artwork.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1=".4" x2="1" y2=".7"><stop stop-color="#080912"/><stop offset=".53" stop-color="#10122b"/><stop offset="1" stop-color="#220b26"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#ff8846" stop-opacity=".65"/><stop offset=".38" stop-color="#e74370" stop-opacity=".33"/><stop offset=".68" stop-color="#6b2cf4" stop-opacity=".14"/><stop offset="1" stop-color="#081021" stop-opacity="0"/></radialGradient>
+  <radialGradient id="sun" cx=".28" cy=".22" r=".8"><stop stop-color="#fff7d3"/><stop offset=".24" stop-color="#ffc361"/><stop offset=".55" stop-color="#fd703a"/><stop offset=".8" stop-color="#e62b63"/><stop offset="1" stop-color="#481a75"/></radialGradient>
+  <linearGradient id="ribbon" x1="0" x2="1" y1="1" y2="0"><stop stop-color="#134ad7" stop-opacity=".1"/><stop offset=".25" stop-color="#2779ff"/><stop offset=".53" stop-color="#981de0"/><stop offset=".76" stop-color="#ff3865"/><stop offset="1" stop-color="#ffad42"/></linearGradient>
+  <linearGradient id="shade" x1="0" x2="1"><stop offset=".15" stop-color="#070910"/><stop offset=".60" stop-color="#0b0c16" stop-opacity=".85"/><stop offset=".85" stop-color="#0b0c16" stop-opacity="0"/></linearGradient>
+  <clipPath id="clip"><rect width="1280" height="430" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+  <rect width="1280" height="430" fill="url(#bg)"/>
+  <circle cx="1034" cy="206" r="245" fill="url(#halo)"/>
+  <path d="M405 430 C690 343 805 380 935 218 S1200 97 1390 39 V160 C1180 158 1130 267 973 330 S686 384 560 480Z" fill="url(#ribbon)" opacity=".55"/>
+  <g fill="none" stroke="#c4c8ff" opacity=".28" transform="rotate(-26 1033 204)">
+    <ellipse cx="1033" cy="204" rx="221" ry="70"/><ellipse cx="1033" cy="204" rx="184" ry="57"/><ellipse cx="1033" cy="204" rx="256" ry="96" stroke-dasharray="3 8"/>
+  </g>
+  <circle cx="1034" cy="206" r="121" fill="url(#sun)" stroke="#ffc898" stroke-width="1.6"/>
+  <path d="M938 258 C977 223 1058 255 1144 218 C1107 292 1026 331 970 300Z" fill="#7e1a70" opacity=".3"/>
+  <path d="M934 150 C989 132 1040 170 1124 124" fill="none" stroke="#fff4c0" stroke-opacity=".5" stroke-width="2"/>
+  <ellipse cx="1033" cy="204" rx="221" ry="70" fill="none" stroke="#ffc3ae" stroke-opacity=".63" stroke-width="1.2" transform="rotate(-26 1033 204)" stroke-dasharray="150 17 115 240"/>
+  <g fill="#f6f6fb"><circle cx="1195" cy="90" r="4"/><circle cx="818" cy="259" r="2"/><circle cx="1263" cy="158" r="2.8"/></g>
+  <circle cx="1147" cy="316" r="20" fill="#1888d7" opacity=".9"/><circle cx="1141" cy="310" r="5" fill="#cff5ff" opacity=".45"/>
+  <rect width="1280" height="430" fill="url(#shade)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <circle cx="51" cy="48" r="5" fill="#ff4a24"/>
+    <text x="68" y="53" fill="#ff8258" font-weight="700" font-size="17" letter-spacing="3">NOW EXPLORING / PORTFOLIO 2026</text>
+    <text x="45" y="139" fill="#F5F5F1" font-size="66" font-weight="900" letter-spacing="-2">MOHAMMAD</text>
+    <text x="45" y="213" fill="#F5F5F1" font-size="66" font-weight="900" letter-spacing="-2">RAYA SATRIATAMA</text>
+    <text x="49" y="263" fill="#ffffff" font-size="25" font-weight="700">AI / ML ENGINEERING  ·  DATA SCIENCE</text>
+    <text x="50" y="302" fill="#b9c2d4" font-size="20">Software engineering, intelligent systems &amp; applied research.</text>
+    <rect x="49" y="337" width="233" height="41" rx="8" fill="#f5f5f1"/>
+    <text x="68" y="364" fill="#101116" font-size="15" font-weight="700" letter-spacing="1">RESEARCH-LED</text>
+    <rect x="295" y="337" width="281" height="41" rx="8" fill="#ffffff" fill-opacity=".07" stroke="#b9c2d4" stroke-opacity=".46"/>
+    <text x="312" y="364" fill="#f0f0f6" font-size="15" font-weight="700" letter-spacing="1">IMPLEMENTATION-GROUNDED</text>
+    <text x="1232" y="402" text-anchor="end" fill="#d7d9e8" font-size="12" font-weight="700" letter-spacing="2">RAYA / 01</text>
+  </g>
+</g>
+<rect x=".7" y=".7" width="1278.6" height="428.6" rx="20" fill="none" stroke="#3c4050" stroke-opacity=".8"/>
+</svg>
