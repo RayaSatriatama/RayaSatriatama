@@ -209,6 +209,36 @@ def activity(day,daily):
         save('log'+('-mobile' if mobile else ''),580 if mobile else 940,550 if mobile else 264,art,summary+' Legend: 0, 1–2, 3–5, 6–9, 10+ contributions per day.',css)
     return summary
 
+def contact_links():
+    """Four separately linked Mission Tags with gentle, motion-safe vector animation."""
+    contacts=[
+        ('Portfolio','portfolio','https://alikakafruits.my.canva.site/raya-satriatama-portofolio',O),
+        ('LinkedIn','linkedin','https://linkedin.com/in/rayasatriatama/',B),
+        ('Kaggle','kaggle','https://www.kaggle.com/mrayasatriatama','#20BEFF'),
+        ('Email','email','mailto:rayasatriatama5@gmail.com',Y),
+    ]
+    glyphs=[
+        '<g fill="none" stroke="{c}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18M10 12v3h4v-3"/></g>',
+        '<path transform="scale(1.5)" fill="{c}" fill-rule="evenodd" d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zM4.943 13.394V6.169H2.542v7.225h2.401zM3.743 5.182c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.39 3.225 2.39 3.934c0 .694.52 1.248 1.333 1.248h.02zM13.458 13.394V9.357c0-2.163-1.154-3.17-2.692-3.17-1.24 0-1.797.682-2.105 1.162V6.169h-2.4v7.225h2.4V9.36c0-.216.016-.432.08-.586.173-.432.568-.88 1.23-.88.869 0 1.217.663 1.217 1.635v3.865h2.27z"/>',
+        '<path fill="{c}" d="M5 0h3.3v14.1l6.8-6.8h4.1l-7 6.7L19.6 24h-4.2l-5.5-7.6-1.6 1.5V24H5z"/>',
+        '<g fill="none" stroke="{c}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="2.4"/><path d="m3 6 9 7 9-7M3 18l6-6m12 6-6-6"/></g>',
+    ]
+    tags=[]
+    for i,(name,key,url,c) in enumerate(contacts):
+        art='<rect x="0.75" y="2" width="149.5" height="42" rx="6" fill="#0B122B" stroke="#34476B"/>'
+        art+='<rect x="7" y="8" width="30" height="30" rx="5" fill="#1B2B4B"/>'
+        art+=f'<rect class="contact-edge" x="7.5" y="8.5" width="29" height="29" rx="4.5" fill="none" stroke="{c}" stroke-opacity=".16"/>'
+        art+=group('<g class="contact-glyph">'+glyphs[i].format(c=c)+'</g>','translate(13 14) scale(.75)')
+        art+=text(45,28,name,16,W,weight=600)
+        css=('@keyframes contact-signal{0%,100%{transform:translateY(0);opacity:.88}50%{transform:translateY(-1.6px);opacity:1}}'
+             '@keyframes contact-edge{0%,100%{stroke-opacity:.16}50%{stroke-opacity:.55}}'
+             f'.contact-glyph{{animation:contact-signal 3.8s ease-in-out -{i*.65:.2f}s infinite}}'
+             f'.contact-edge{{animation:contact-edge 3.8s ease-in-out -{i*.65:.2f}s infinite}}')
+        asset='contact-'+key
+        save(asset,151,46,art,name,css,width=151)
+        tags.append(f'<a href="{escape(url,quote=True)}"><img alt="{name}" src="./assets/raya/{asset}.svg" width="151" height="46"></a>')
+    return '<p align="center">'+' '.join(tags)+'</p>'
+
 def main(data):
     OUT.mkdir(parents=True,exist_ok=True)
     day=date.fromisoformat(data['date'])
@@ -233,7 +263,7 @@ def main(data):
             copy=text(0,242,title,36 if len(title)<18 else 33)+text(0,284,caption,min(29, int(660/len(caption))),B,'start',400)
             save(key+('-mobile' if mobile else ''),420,306,ART[name]+copy,title,width=136 if mobile else 198)
         cards.append(picture(key,name+' — '+caption,HOME+'/'+name))
-    links='[Portfolio](https://alikakafruits.my.canva.site/raya-satriatama-portofolio) · [LinkedIn](https://linkedin.com/in/rayasatriatama/) · [Kaggle](https://www.kaggle.com/mrayasatriatama) · [Email](mailto:rayasatriatama5@gmail.com)'
+    links=contact_links()
     parts=[picture('header','Raya Satriatama — AI Engineering / Data Science',HOME),links,
            '## Skill Universe',picture('universe','Languages in orbit from public non-fork repository bytes; selected tools — '+', '.join(STACK[5:])),
            '## Moons' if cards else '', '<p align="center">'+' '.join(cards)+'</p>' if cards else '',
