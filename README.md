@@ -12,12 +12,12 @@
 
 ## Repo Galaxy
 
-[20 public repos · 6 stars ↗](https://github.com/RayaSatriatama?tab=repositories)
+[20 public repos (excluding forks) · 6 stars ↗](https://github.com/RayaSatriatama?tab=repositories)
 
 <a href="https://github.com/RayaSatriatama?tab=repositories"><picture><source media="(max-width: 767px)" srcset="./assets/raya/galaxy-mobile.svg"><img alt="Jupyter Notebook 48%, C++ 17%, Python 12%, TypeScript 7%, Go 4%" src="./assets/raya/galaxy.svg"></picture></a>
 
 ## Orbit Log
 
-<a href="https://github.com/RayaSatriatama?tab=overview"><picture><source media="(max-width: 767px)" srcset="./assets/raya/log-mobile.svg"><img alt="26 weeks · 184 contributions in 365 days. Current streak 1 days. Best streak 6 days." src="./assets/raya/log.svg"></picture></a>
+<a href="https://github.com/RayaSatriatama?tab=overview"><picture><source media="(max-width: 767px)" srcset="./assets/raya/log-mobile.svg"><img alt="26 weeks · 185 contributions in 365 days. Current streak 1 day. Best streak 6 days." src="./assets/raya/log.svg"></picture></a>
 
 <sub>[@RayaSatriatama](https://github.com/RayaSatriatama) · 31 Dec 2026 UTC</sub>
