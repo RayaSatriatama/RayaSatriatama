@@ -110,7 +110,10 @@ def galaxy(repos,langs):
         defs+=f'<radialGradient id="glow{i}"><stop stop-color="{color}"/><stop offset=".3" stop-color="{color}" stop-opacity=".58"/><stop offset="1" stop-color="{color}" stop-opacity="0"/></radialGradient>'
         body=f'<title>{escape(name)} · {info["stars"]} stars</title><g class="aura{i}">'+dot(0,0,size*4.5,f'url(#glow{i})')+'</g>'
         for factor,fill in [(1,color),(.43,'#fff')]:
-            body+=f'<path d="{STAR}" fill="{fill}" transform="scale({factor*size/6.0})"/>'
+            if i<4:
+                body+=f'<path d="{STAR}" fill="{fill}" transform="scale({factor*size/6.0})"/>'
+            else:
+                body+=dot(0,0,round(factor*size,3),fill)
         css+=f'.aura{i}{{animation:pulse {2.7+i*1.37%2.9:.2f}s ease-in-out -{i*1.13%4.7:.2f}s infinite}}'
         art+=group(body,f'translate({x} {y})')
         if i<4:
