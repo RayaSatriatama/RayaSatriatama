@@ -148,7 +148,7 @@ def activity(day,daily):
         best=max(current,best)
     days=175+day.weekday()+1
     start=day-timedelta(days=days-1)
-    palette=['#202C45','#3658A6','#6498E8','#A5CEFF','#FF5757']
+    palette=['#202C45','#FFD66F','#FFAC52','#FF783C','#FF5757']
     def level(n):
         return 0 if n==0 else 1 if n<=2 else 2 if n<=5 else 3 if n<=9 else 4
     def duration(n):
