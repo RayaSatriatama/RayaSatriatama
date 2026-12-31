@@ -188,16 +188,13 @@ def main(data):
             save(key+('-mobile' if mobile else ''),420,306,ART[name]+copy,title,width=136 if mobile else 198)
         cards.append(picture(key,name+' — '+caption,HOME+'/'+name))
     links='[Portfolio](https://alikakafruits.my.canva.site/raya-satriatama-portofolio) · [LinkedIn](https://linkedin.com/in/rayasatriatama/) · [Kaggle](https://www.kaggle.com/mrayasatriatama) · [Email](mailto:rayasatriatama5@gmail.com)'
-    counts=data['counts']
-    account=f'{counts["public"]} public repos (all)'
     parts=[picture('header','Raya Satriatama — AI Engineering / Data Science',HOME),links,
            '## Skill Universe',picture('universe','Languages in orbit from public non-fork repository bytes; selected tools — '+', '.join(STACK[5:])),
            '## Moons' if cards else '', '<p align="center">'+' '.join(cards)+'</p>' if cards else '',
            '## Repo Galaxy',
            f'[{len(repos)} public repos (excluding forks) · {sum(r["stars"] for r in repos.values())} stars ↗]({HOME}?tab=repositories)',
            picture('galaxy',', '.join(f'{k} {v:.0f}%' for k,v in langs),HOME+'?tab=repositories'),
-           '## Orbit Log',picture('log','26 weeks · '+summary,HOME+'?tab=overview'),
-           f'<sub>{account} · Calendar: {data["calendar_scope"]} · [Refresh every 5 min]({HOME}/RayaSatriatama/actions) · {day:%d %b %Y} UTC</sub>']
+           '## Orbit Log',picture('log','26 weeks · '+summary,HOME+'?tab=overview')]
     readme='\n\n'.join(p for p in parts if p)+'\n'
     for path in re.findall(r'(?:srcset|src)="([^"]+)"',readme):assert Path(path).is_file()
     assert len(re.findall('class="aura', (OUT/'galaxy.svg').read_text()))==len(repos)
