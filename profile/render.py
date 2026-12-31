@@ -150,7 +150,9 @@ def activity(day,daily):
         stamp=day-timedelta(days=days-1-i)
         cells+=f'<rect class="week{i//7}" x="{16+21*(i//7)}" y="{22+21*(i%7)}" width="17" height="17" rx="3" fill="{c}"><title>{stamp} · {n}</title></rect>'
     for j in range(26):css+=f'.week{j}{{animation:show .28s ease-out {j*.02}s both}}'
-    summary=f'{sum(daily)} contributions in 365 days. Current streak {current} days. Best streak {best} days.'
+    def duration(n):
+        return f'{n} day' if n == 1 else f'{n} days'
+    summary=f'{sum(daily)} contributions in 365 days. Current streak {duration(current)}. Best streak {duration(best)}.'
     for mobile in [False,True]:
         numbers=''
         for j,(desc,value) in enumerate([('Contributions · 365d',sum(daily)),('Current streak',current),('Best streak · 365d',best)]):
@@ -185,7 +187,7 @@ def main(data):
            '## Skill Universe',picture('universe','Languages in orbit and tools — '+', '.join(STACK)),
            '## Moons' if cards else '', '<p align="center">'+' '.join(cards)+'</p>' if cards else '',
            '## Repo Galaxy',
-           f'[{len(repos)} public repos · {sum(r["stars"] for r in repos.values())} stars ↗]({HOME}?tab=repositories)',
+           f'[{len(repos)} public repos (excluding forks) · {sum(r["stars"] for r in repos.values())} stars ↗]({HOME}?tab=repositories)',
            picture('galaxy',', '.join(f'{k} {v:.0f}%' for k,v in langs),HOME+'?tab=repositories'),
            '## Orbit Log',picture('log','26 weeks · '+summary,HOME+'?tab=overview'),
            f'<sub>[@RayaSatriatama]({HOME}) · {day:%d %b %Y} UTC</sub>']
