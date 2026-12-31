@@ -18,6 +18,4 @@
 
 ## Orbit Log
 
-<a href="https://github.com/RayaSatriatama?tab=overview"><picture><source media="(max-width: 767px)" srcset="./assets/raya/log-mobile.svg"><img alt="26 weeks · 186 contributions in 365 days. Current streak 1 day. Best streak 6 days." src="./assets/raya/log.svg"></picture></a>
-
-<sub>26 public repos (all) · Calendar: public profile API · [Refresh every 5 min](https://github.com/RayaSatriatama/RayaSatriatama/actions) · 31 Dec 2026 UTC</sub>
+<a href="https://github.com/RayaSatriatama?tab=overview"><picture><source media="(max-width: 767px)" srcset="./assets/raya/log-mobile.svg"><img alt="26 weeks · 187 contributions in 365 days. Current streak 1 day. Best streak 6 days." src="./assets/raya/log.svg"></picture></a>
