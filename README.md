@@ -1,5 +1,5 @@
 <!-- Original portfolio layout combining cinematic and orbital motifs. -->
-![Mohammad Raya Satriatama | Software Engineering, AI/ML Engineering, Data Science](./assets/cinematic-profile.svg)
+[![Mohammad Raya Satriatama | Software Engineering, AI/ML Engineering, Data Science](./assets/cinematic-profile.svg)](https://alikakafruits.my.canva.site/raya-satriatama-portofolio)
 
 [**Explore portfolio**](https://alikakafruits.my.canva.site/raya-satriatama-portofolio) · [LinkedIn](https://linkedin.com/in/rayasatriatama/) · [Kaggle](https://www.kaggle.com/mrayasatriatama) · [Email](mailto:rayasatriatama5@gmail.com)
 
@@ -7,9 +7,16 @@
 
 ## 01 / Featured episodes
 
-![Three featured episodes: Agentic AI and LightRAG, Wazuh MCP Server, Dicoding GenAI](./assets/featured-episodes.svg)
+<p align="center">
+  <a href="https://github.com/RayaSatriatama/thesis_result"><img src="./assets/episode-01.svg" width="32%" alt="EP01 — Agentic AI + LightRAG, open repository"></a>
+  <a href="https://github.com/RayaSatriatama/wazuh-mcp-server"><img src="./assets/episode-02.svg" width="32%" alt="EP02 — Wazuh MCP Server, open repository"></a>
+  <a href="https://github.com/RayaSatriatama/Dicoding-GenAI-WebApps"><img src="./assets/episode-03.svg" width="32%" alt="EP03 — Dicoding GenAI WebApps, open repository"></a>
+</p>
 
 **[▶ EP01 — Agentic AI + LightRAG](https://github.com/RayaSatriatama/thesis_result)** · **[▶ EP02 — Wazuh MCP Server](https://github.com/RayaSatriatama/wazuh-mcp-server)** · **[▶ EP03 — Dicoding GenAI WebApps](https://github.com/RayaSatriatama/Dicoding-GenAI-WebApps)**
+
+<details>
+<summary><b>▶ View the full seven-episode guide</b></summary>
 
 ### Episode guide
 
@@ -22,6 +29,8 @@
 | **[BBC News Classification](https://github.com/RayaSatriatama/LSTM-BBC-News)** | NLP pipeline and LSTM classifier for five news categories. | Python · NLP · TensorFlow |
 | **SIGNOVA Smart Glove** | Sensor-equipped glove, gesture classification, BLE telemetry, and a companion learning application. PIMNAS 38 finalist. | ESP32-S3 · CNN-BiLSTM · BLE |
 | **Miralogy** | Team project for personalized beauty recommendations and face-aware guidance, with on-device landmark mapping. | MediaPipe · FastAPI · PostgreSQL |
+
+</details>
 
 ## 02 / About
 
@@ -53,9 +62,57 @@ The results describe the tested workflows and evidence budgets, not isolated age
 
 ## 04 / Skill universe
 
-![Orbital map: Python, JavaScript and TypeScript, SQL, C/C++, Go and R](./assets/skill-universe.svg)
+[![Animated skill universe: six programming languages orbiting AI engineering](./assets/skill-universe.svg)](#planet-guide)
 
-*An illustrative map of selected programming languages; orbital sizes are not usage statistics.*
+*The planets orbit at illustrative speeds, not measured usage rates. Click the map to explore a language.*
+
+### Planet guide
+
+<details>
+<summary>🔵 <b>Python</b> · AI, machine learning &amp; data</summary>
+
+TensorFlow, PyTorch, Pandas, scikit-learn, LightRAG, LangChain, and MCP.
+
+[Agentic AI + LightRAG](https://github.com/RayaSatriatama/thesis_result) · [Wazuh MCP Server](https://github.com/RayaSatriatama/wazuh-mcp-server) · [E-Commerce Data Analysis](https://github.com/RayaSatriatama/E-Commerce_Public_Data_Analysis_Project)
+
+</details>
+<details>
+<summary>🟡 <b>JavaScript / TypeScript</b> · Applications</summary>
+
+React, Next.js, Vite, web interfaces, API integration, and application tooling.
+
+[Dicoding GenAI WebApps](https://github.com/RayaSatriatama/Dicoding-GenAI-WebApps)
+
+</details>
+<details>
+<summary>🟣 <b>SQL</b> · Data systems</summary>
+
+PostgreSQL, SQLite, ClickHouse, database design, analytical queries, and data integration.
+
+</details>
+<details>
+<summary>🔵 <b>C / C++</b> · Edge computing &amp; IoT</summary>
+
+ESP32, Arduino, embedded firmware, sensor systems, and industrial automation.
+
+[IoT Smart Bin](https://github.com/RayaSatriatama/IoT-Trashcan) · SIGNOVA Smart Glove
+
+</details>
+<details>
+<summary>🟢 <b>Go</b> · Backend systems</summary>
+
+Go is part of my software engineering toolkit, alongside Python and TypeScript for backend and API development.
+
+</details>
+<details>
+<summary>🟣 <b>R</b> · Statistical analysis</summary>
+
+Statistical analysis and data exploration alongside Python and SQL.
+
+</details>
+
+<details>
+<summary><b>▶ Explore the full technical toolkit</b></summary>
 
 ### Technical toolkit
 
@@ -67,6 +124,8 @@ The results describe the tested workflows and evidence budgets, not isolated age
 | **Security & observability** | Wazuh, Grafana, TheHive, Cortex, OpenSearch, security automation |
 | **Cloud & analytics** | Google Cloud, AWS, Azure, Looker, Tableau, Streamlit |
 | **Other systems** | C/C++, ESP32, Arduino, PlatformIO, PLC, Unity |
+
+</details>
 
 ## 05 / Recognition
 
@@ -83,6 +142,3 @@ The results describe the tested workflows and evidence budgets, not isolated age
 
 [LinkedIn](https://linkedin.com/in/rayasatriatama/) · [Portfolio](https://alikakafruits.my.canva.site/raya-satriatama-portofolio) · [Email](mailto:rayasatriatama5@gmail.com) · [Kaggle](https://www.kaggle.com/mrayasatriatama)
 
----
-
-<sub>PORTFOLIO 2026 / GITHUB PROFILE · Original design inspired by <a href="https://www.gitskins.com/templates/now-streaming">Now Streaming</a> and <a href="https://www.gitskins.com/templates/solar-system">Solar System</a> by GitSkins. All graphics are hosted in this repository.</sub>
