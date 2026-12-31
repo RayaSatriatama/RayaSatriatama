@@ -1,5 +1,5 @@
 <!-- Original portfolio layout combining cinematic and orbital motifs. -->
-[![Mohammad Raya Satriatama | Software Engineering, AI/ML Engineering, Data Science](./assets/cinematic-profile.svg)](https://alikakafruits.my.canva.site/raya-satriatama-portofolio)
+[![Mohammad Raya Satriatama | Software Engineering, AI/ML Engineering, Data Science](./assets/cinematic-profile-motion.svg)](https://alikakafruits.my.canva.site/raya-satriatama-portofolio)
 
 [**Explore portfolio**](https://alikakafruits.my.canva.site/raya-satriatama-portofolio) · [LinkedIn](https://linkedin.com/in/rayasatriatama/) · [Kaggle](https://www.kaggle.com/mrayasatriatama) · [Email](mailto:rayasatriatama5@gmail.com)
 
@@ -62,7 +62,7 @@ The results describe the tested workflows and evidence budgets, not isolated age
 
 ## 04 / Skill universe
 
-[![Animated skill universe: six programming languages orbiting AI engineering](./assets/skill-universe.svg)](#planet-guide)
+[![Animated skill universe: six programming languages orbiting AI engineering](./assets/skill-universe-motion.svg)](#planet-guide)
 
 *The planets orbit at illustrative speeds, not measured usage rates. Click the map to explore a language.*
 
