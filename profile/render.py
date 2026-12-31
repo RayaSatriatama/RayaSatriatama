@@ -200,13 +200,12 @@ def activity(day,daily):
         sw=(w-gap)/2
         sy=y+h+10
         sh=120 if mobile else 110
-        for j,(label,value,note) in enumerate([('Current streak',current,'Consecutive days'),('Best streak',best,'Last 365 days')]):
+        for j,(label,value) in enumerate([('Current streak',current),('Best streak',best)]):
             sx=x+j*(sw+gap)
             art+=f'<rect x="{sx}" y="{sy}" width="{sw}" height="{sh}" rx="5" fill="#111c36" stroke="#2b3d60"/>'
             art+=text(sx+12,sy+(33 if mobile else 27),label,24 if mobile else 16,muted,weight=600)
             # Explicit unit and flexible size for long streaks.
             art+=text(sx+12,sy+(80 if mobile else 69),duration(value),36 if mobile else 29,Y,weight=700)
-            art+=text(sx+12,sy+(106 if mobile else 93),note,19 if mobile else 14,muted,weight=400)
         save('log'+('-mobile' if mobile else ''),580 if mobile else 940,550 if mobile else 264,art,summary+' Legend: 0, 1–2, 3–5, 6–9, 10+ contributions per day.',css)
     return summary
 
