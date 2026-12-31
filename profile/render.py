@@ -147,23 +147,66 @@ def activity(day,daily):
         current=current+1 if value else 0
         best=max(current,best)
     days=175+day.weekday()+1
-    cells=''
-    css=''
-    for i,n in enumerate(daily[-days:]):
-        c=['#1e2e54',L,B,O,Y][min(n.bit_length(),4)]
-        stamp=day-timedelta(days=days-1-i)
-        cells+=f'<rect class="week{i//7}" x="{16+21*(i//7)}" y="{22+21*(i%7)}" width="17" height="17" rx="3" fill="{c}"><title>{stamp} · {n}</title></rect>'
-    for j in range(26):css+=f'.week{j}{{animation:show .28s ease-out {j*.02}s both}}'
+    start=day-timedelta(days=days-1)
+    palette=['#202C45','#3658A6','#6498E8','#A5CEFF','#FFD66F']
+    def level(n):
+        return 0 if n==0 else 1 if n<=2 else 2 if n<=5 else 3 if n<=9 else 4
     def duration(n):
         return f'{n} day' if n == 1 else f'{n} days'
     summary=f'{sum(daily)} contributions in 365 days. Current streak {duration(current)}. Best streak {duration(best)}.'
+    css=''.join(f'.week{j}{{animation:show .28s ease-out {j*.02}s both}}' for j in range(26))
+    css+='.log-sat{animation:spin 16s linear infinite}'
     for mobile in [False,True]:
-        numbers=''
-        for j,(desc,value) in enumerate([('Contributions · 365d',sum(daily)),('Current streak',current),('Best streak · 365d',best)]):
-            y=(227 if mobile else 57)+(54 if mobile else 46)*j
-            numbers+=text(16 if mobile else 601,y,desc,29 if mobile else 21,W,'start',500)
-            numbers+=text(556 if mobile else 914,y,value,32 if mobile else 25,Y,'end')
-        save('log'+('-mobile' if mobile else ''),580 if mobile else 940,365 if mobile else 188,cells+numbers,summary,css)
+        muted='#bac9df'
+        line='#34476b'
+        cells=''
+        for i,n in enumerate(daily[-days:]):
+            stamp=start+timedelta(days=i)
+            cells+=f'<rect class="week{i//7}" x="{16+21*(i//7)}" y="{60+21*(i%7)}" width="17" height="17" rx="3" fill="{palette[level(n)]}"><title>{stamp} · {n}</title></rect>'
+        period=(f'{start:%b}–{day:%b %Y}' if start.year==day.year else f'{start:%b %Y}–{day:%b %Y}')
+        cal=text(16,26,'26-week activity',25 if mobile else 21,W,weight=700)+text(558,26,period,19 if mobile else 17,muted,'end',400)
+        prev=None
+        for j in range(26):
+            stamp=start+timedelta(weeks=j)
+            if stamp>day:break
+            if stamp.month!=prev:
+                # A late-month first column may be adjacent to the next label.
+                if j!=1 or not (start.day>=25):
+                    cal+=text(16+21*j,49,stamp.strftime('%b'),20 if mobile else 17,muted,weight=400)
+                prev=stamp.month
+        cal+=cells
+        # Exact, fixed contribution count ranges; no relative normalization.
+        for j,label in enumerate(['0','1–2','3–5','6–9','≥10']):
+            x=16+110*j
+            cal+=f'<rect x="{x}" y="225" width="18" height="18" rx="3" fill="{palette[j]}"/>'
+            cal+=text(x+25,241,label,23 if mobile else 18,muted,weight=500)
+        x,y,w,h=(16,273,548,142) if mobile else (594,16,330,112)
+        art=cal+f'<defs><linearGradient id="log-panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#152342"/><stop offset="1" stop-color="#0d1730"/></linearGradient></defs>'
+        art+=f'<path d="M580 16V248" stroke="{line}"/>' if not mobile else f'<path d="M16 258H564" stroke="{line}"/>'
+        art+=f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="6" fill="url(#log-panel)" stroke="{line}"/>'
+        art+=text(x+16,y+(37 if mobile else 29),'Contributions · 365d',25 if mobile else 17,muted,weight=600)
+        num=str(sum(daily))
+        size=min(70 if mobile else 54,int((w-145)/(max(len(num),1)*.66)))
+        art+=text(x+16,y+h-20,num,size,Y,weight=700)
+        # Small orbital mark: inline vector, no external images or script.
+        px,py=x+w-63,y+h/2
+        orbit='<ellipse rx="43" ry="22" transform="rotate(-35)" fill="none" stroke="#54719e" stroke-width="1.2"/>'
+        orbit+='<ellipse rx="54" ry="30" transform="rotate(27)" fill="none" stroke="#54719e" stroke-dasharray="2 5"/>'
+        orbit+=dot(0,0,11,O)+'<path d="M-10 -5h20m-21 5h22m-20 5h18" stroke="#ffd66f" stroke-width="1.1"/>'
+        orbit+=f'<g class="log-sat"><path d="{STAR}" transform="translate(43 0) scale(.48)" fill="{W}"/></g>'
+        art+=group(orbit,f'translate({px} {py})')
+        gap=10
+        sw=(w-gap)/2
+        sy=y+h+10
+        sh=120 if mobile else 110
+        for j,(label,value,note) in enumerate([('Current streak',current,'Consecutive days'),('Best streak',best,'Last 365 days')]):
+            sx=x+j*(sw+gap)
+            art+=f'<rect x="{sx}" y="{sy}" width="{sw}" height="{sh}" rx="5" fill="#111c36" stroke="#2b3d60"/>'
+            art+=text(sx+12,sy+(33 if mobile else 27),label,24 if mobile else 16,muted,weight=600)
+            # Explicit unit and flexible size for long streaks.
+            art+=text(sx+12,sy+(80 if mobile else 69),duration(value),36 if mobile else 29,Y,weight=700)
+            art+=text(sx+12,sy+(106 if mobile else 93),note,19 if mobile else 14,muted,weight=400)
+        save('log'+('-mobile' if mobile else ''),580 if mobile else 940,550 if mobile else 264,art,summary+' Legend: 0, 1–2, 3–5, 6–9, 10+ contributions per day.',css)
     return summary
 
 def main(data):
