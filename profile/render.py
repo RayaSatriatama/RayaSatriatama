@@ -148,7 +148,7 @@ def activity(day,daily):
         best=max(current,best)
     days=175+day.weekday()+1
     start=day-timedelta(days=days-1)
-    palette=['#202C45','#3658A6','#6498E8','#A5CEFF','#FFD66F']
+    palette=['#202C45','#3658A6','#6498E8','#A5CEFF','#FF5757']
     def level(n):
         return 0 if n==0 else 1 if n<=2 else 2 if n<=5 else 3 if n<=9 else 4
     def duration(n):
@@ -175,11 +175,12 @@ def activity(day,daily):
                     cal+=text(16+21*j,49,stamp.strftime('%b'),20 if mobile else 17,muted,weight=400)
                 prev=stamp.month
         cal+=cells
-        # Exact, fixed contribution count ranges; no relative normalization.
+        # Keep the compact Less–More indicator; expose fixed ranges in the SVG titles.
+        cal+=text(378,241,'Less',23 if mobile else 18,muted,'end',400)
         for j,label in enumerate(['0','1–2','3–5','6–9','≥10']):
-            x=16+110*j
-            cal+=f'<rect x="{x}" y="225" width="18" height="18" rx="3" fill="{palette[j]}"/>'
-            cal+=text(x+25,241,label,23 if mobile else 18,muted,weight=500)
+            x=388+22*j
+            cal+=f'<rect x="{x}" y="225" width="18" height="18" rx="3" fill="{palette[j]}"><title>{label} contributions per day</title></rect>'
+        cal+=text(507,241,'More',23 if mobile else 18,muted,weight=400)
         x,y,w,h=(16,273,548,142) if mobile else (594,16,330,112)
         art=cal+f'<defs><linearGradient id="log-panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#152342"/><stop offset="1" stop-color="#0d1730"/></linearGradient></defs>'
         art+=f'<path d="M580 16V248" stroke="{line}"/>' if not mobile else f'<path d="M16 258H564" stroke="{line}"/>'
