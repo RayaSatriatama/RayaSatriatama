@@ -1,70 +1,77 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=miracode&color=%2336BCF7&center=true&vCenter=true&width=500&lines=Welcome+to+My+GitHub;ML/AI/Data+Engineer;IoT+Enthusiast;Game+Developer;Building+the+Future+with+Technology" />
-</h1>
+<!-- Profile layout based on Case File by GitSkins, personalized to my 2026 portfolio. -->
 
-<div align="center">
-  <h2 style="color:#36BCF7;">Hi there, I'm <span style="font-weight:bold;">Raya Satriatama</span>! 👋</h2>
-</div>
+![Mohammad Raya Satriatama | Software Engineering · AI/ML Engineering · Data Science](./assets/portfolio-profile-header.svg)
 
-<p style="font-size:16px; line-height:1.6;">
-I'm a versatile <strong>ML/AI/Data Engineer</strong>, <strong>IoT Enthusiast</strong>, <strong>Game Developer</strong>, and <strong>Industrial Automation Engineer</strong> with a deep passion for using technology to push the boundaries of innovation. Whether it's building intelligent systems, connecting devices for smarter automation, crafting immersive gaming experiences, or optimizing industrial processes, I love turning ideas into reality through code.
-</p>
+**Research-led. Implementation-grounded.**
 
-<ul style="font-size:16px; line-height:1.6;">
-  <li>🔭 I’m currently working on <strong>cutting-edge ML/AI/Data projects</strong>, <strong>IoT automation systems</strong>, <strong>industrial automation solutions</strong>, and <strong>game prototypes</strong></li>
-  <li>👯 I’m looking to collaborate on <strong>innovative AI, IoT, Industrial Automation, and gaming projects</strong></li>
-  <li>📫 Reach me at: <strong>rayasatriatama5@gmail.com</strong></li>
-</ul>
+[Portfolio](https://alikakafruits.my.canva.site/raya-satriatama-portofolio) · [LinkedIn](https://linkedin.com/in/rayasatriatama/) · [Kaggle](https://www.kaggle.com/mrayasatriatama) · [Email](mailto:rayasatriatama5@gmail.com)
 
-<h3 align="center">📊 GitHub Stats</h3>
+---
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rayasatriatama&theme=tokyonight&hide_border=false" alt="GitHub Streak Stats" />
-</div>
+## 01 / About
 
-<h3 align="center">🛠️ Tech Stack</h3>
+I'm a Software Engineering graduate focused on building and evaluating intelligent software systems. My work spans Agentic AI, retrieval-augmented generation (RAG), machine learning, data science, backend integration, and security automation.
 
-<div align="left">
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
-  <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/sql-%2300f.svg?style=for-the-badge&logo=sql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
-  <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB" alt="Express.js" />
-  <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/neo4j-%23008CC1.svg?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j" />
-  <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/NoSQL-4479A1?style=for-the-badge&logoColor=white" alt="NoSQL" />
-  <img src="https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" />
-  <img src="https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white" alt="Arduino" />
-  <img src="https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi&logoColor=white" alt="Raspberry Pi" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-</div>
+I enjoy the full path from research and experimentation to implementation, testing, and real-world delivery.
 
-<h3 align="center">🚀 Another Project</h3>
+**B.Sc. Software Engineering** · Universitas Pendidikan Indonesia · **GPA 3.96/4.00**
 
-<div align="center">
-  <a href="https://alikakafruits.my.canva.site/raya-satriatama-portofolio" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-36BCF7?style=for-the-badge&logo=canva&logoColor=white" alt="Portfolio">
-  </a>
-  <a href="https://www.kaggle.com/mrayasatriatama" target="_blank">
-    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle">
-  </a>
-</div>
+- **PT Telkom Indonesia:** LLM-assisted security automation, anomaly detection, monitoring dashboards, and automated reporting.
+- **Dicoding Indonesia:** External Code Reviewer for machine learning, data science, NLP, and generative AI projects.
+- **Universitas Pendidikan Indonesia:** Research lab teaching assistant, supporting research design and data analysis.
 
-<h3 align="center">🌐 Let's Connect</h3>
+## 02 / Selected work
 
-<div align="center">
-  <a href="https://www.instagram.com/rayasatriatama10/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"> 
-  </a>
-  <a href="https://linkedin.com/in/rayasatriatama/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-</div>
+| Project | What I built or studied | Stack |
+| :--- | :--- | :--- |
+| **[Agentic AI + LightRAG](https://github.com/RayaSatriatama/thesis_result)** | Four-agent workflow for evidence-grounded bilingual educational storytelling, evaluated against a single-call baseline. | Python · LightRAG · LLMs |
+| **[Wazuh MCP Server](https://github.com/RayaSatriatama/wazuh-mcp-server)** | Model Context Protocol integration connecting security monitoring services to AI applications. | Python · MCP · Wazuh · Docker |
+| **[Dicoding GenAI WebApps](https://github.com/RayaSatriatama/Dicoding-GenAI-WebApps)** | Led a three-person team building an educational AI application with document-grounded generation, quizzes, and learner support. | React · FastAPI · MongoDB · RAG |
+| **[E-Commerce Data Analysis](https://github.com/RayaSatriatama/E-Commerce_Public_Data_Analysis_Project)** | Interactive analysis of customer behavior, regional performance, and delivery trends in the Olist dataset. | Python · Pandas · Streamlit |
+| **[BBC News Classification](https://github.com/RayaSatriatama/LSTM-BBC-News)** | NLP pipeline and LSTM classifier for five news categories. | Python · NLP · TensorFlow |
+| **SIGNOVA Smart Glove** | Sensor-equipped glove, gesture classification, BLE telemetry, and a companion learning application. PIMNAS 38 finalist. | ESP32-S3 · CNN-BiLSTM · BLE |
+| **Miralogy** | Team project for personalized beauty recommendations and face-aware guidance, with on-device landmark mapping. | MediaPipe · FastAPI · PostgreSQL |
+
+## 03 / Research
+
+**Performance Analysis of Narrative Coherence and Faithfulness in an Agentic AI-LightRAG System for Story-Based Learning** — accepted at ICSET 2026.
+
+The study compares end-to-end workflows across Indonesian and English storytelling on 100 outputs per condition.
+
+| Measure | Single-call baseline | Agentic workflow |
+| :--- | ---: | ---: |
+| G-Eval narrative coherence | 4.122 | **4.574** |
+| RAGAS source grounding | 0.827 | **0.926** |
+| FABLES claim faithfulness | 0.991 | 0.990 |
+
+The results describe the tested workflows and evidence budgets, not isolated agent contributions or learning outcomes.
+
+[Explore the research repository](https://github.com/RayaSatriatama/thesis_result)
+
+## 04 / Technical toolkit
+
+| Area | Technologies |
+| :--- | :--- |
+| **AI & orchestration** | LLM applications, Agentic AI, RAG, LangChain, LightRAG, MCP, Pydantic AI, Langfuse, n8n |
+| **Machine learning & data** | Python, NumPy, Pandas, scikit-learn, TensorFlow, Keras, PyTorch, MLflow, OpenCV, MediaPipe |
+| **Backend & infrastructure** | FastAPI, Flask, React, TypeScript, Go, PostgreSQL, MongoDB, Docker, Kubernetes, Terraform |
+| **Security & observability** | Wazuh, Grafana, TheHive, Cortex, OpenSearch, security automation |
+| **Cloud & analytics** | Google Cloud, AWS, Azure, Looker, Tableau, Streamlit |
+| **Other systems** | C/C++, ESP32, Arduino, PlatformIO, PLC, Unity |
+
+## 05 / Recognition
+
+- **Top 8 Hackers**, IndonesiaNEXT 2026
+- **National finalist**, PIMNAS 38 (SIGNOVA)
+- **Distinction Graduate**, Bangkit Academy 2024 (Machine Learning Path)
+- **Top 3 Company-Based Project**, Dicoding Generative AI
+
+## 06 / Contact
+
+**Build something worth examining.**
+
+[LinkedIn](https://linkedin.com/in/rayasatriatama/) · [Portfolio](https://alikakafruits.my.canva.site/raya-satriatama-portofolio) · [Email](mailto:rayasatriatama5@gmail.com) · [Kaggle](https://www.kaggle.com/mrayasatriatama)
+
+---
+
+<sub>PORTFOLIO 2026 / GITHUB PROFILE · Layout adapted from <a href="https://www.gitskins.com/templates/case-file">Case File by GitSkins</a>.</sub>
