@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="151" height="46" viewBox="0 0 151 46" role="img"><title>Kaggle</title><style>@media (prefers-reduced-motion:no-preference){
+@keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+@keyframes drift{50%{transform:translate(10px,-12px)}}
+@keyframes pulse{0%,100%{opacity:.23;transform:scale(.77)}47%{opacity:1;transform:scale(1.12)}}
+@keyframes twinkle{50%{opacity:.35}}
+@keyframes bar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes show{from{opacity:.32}to{opacity:1}}
+.tw:nth-child(3n){animation:twinkle 5s ease-in-out infinite}
+.spin{animation:spin 180s linear infinite}
+.drifting{animation:drift 8s ease-in-out infinite}
+.scan{animation:spin 16s linear infinite}
+@keyframes contact-signal{0%,100%{transform:translateY(0);opacity:.88}50%{transform:translateY(-1.6px);opacity:1}}@keyframes contact-edge{0%,100%{stroke-opacity:.16}50%{stroke-opacity:.55}}.contact-glyph{animation:contact-signal 3.8s ease-in-out -1.30s infinite}.contact-edge{animation:contact-edge 3.8s ease-in-out -1.30s infinite}}</style><rect width="151" height="46" fill="#0b122b"/><rect x="0.75" y="2" width="149.5" height="42" rx="6" fill="#0B122B" stroke="#34476B"/><rect x="7" y="8" width="30" height="30" rx="5" fill="#1B2B4B"/><rect class="contact-edge" x="7.5" y="8.5" width="29" height="29" rx="4.5" fill="none" stroke="#20BEFF" stroke-opacity=".16"/><g transform="translate(13 14) scale(.75)" style=""><g class="contact-glyph"><path fill="#20BEFF" d="M5 0h3.3v14.1l6.8-6.8h4.1l-7 6.7L19.6 24h-4.2l-5.5-7.6-1.6 1.5V24H5z"/></g></g><text x="45" y="28" font-family="Arial, sans-serif" font-weight="600" font-size="16" text-anchor="start" fill="#fff3da">Kaggle</text></svg>

@@ -1,6 +1,6 @@
 <a href="https://github.com/RayaSatriatama"><picture><source media="(max-width: 767px)" srcset="./assets/raya/header-mobile.svg"><img alt="Raya Satriatama — AI Engineering / Data Science" src="./assets/raya/header.svg"></picture></a>
 
-[Portfolio](https://alikakafruits.my.canva.site/raya-satriatama-portofolio) · [LinkedIn](https://linkedin.com/in/rayasatriatama/) · [Kaggle](https://www.kaggle.com/mrayasatriatama) · [Email](mailto:rayasatriatama5@gmail.com)
+<p align="center"><a href="https://alikakafruits.my.canva.site/raya-satriatama-portofolio"><img alt="Portfolio" src="./assets/raya/contact-portfolio.svg" width="151" height="46"></a> <a href="https://linkedin.com/in/rayasatriatama/"><img alt="LinkedIn" src="./assets/raya/contact-linkedin.svg" width="151" height="46"></a> <a href="https://www.kaggle.com/mrayasatriatama"><img alt="Kaggle" src="./assets/raya/contact-kaggle.svg" width="151" height="46"></a> <a href="mailto:rayasatriatama5@gmail.com"><img alt="Email" src="./assets/raya/contact-email.svg" width="151" height="46"></a></p>
 
 ## Skill Universe
 
@@ -16,4 +16,4 @@
 
 ## Orbit Log
 
-<a href="https://github.com/RayaSatriatama?tab=overview"><picture><source media="(max-width: 767px)" srcset="./assets/raya/log-mobile.svg"><img alt="26 weeks · 193 contributions in 365 days. Current streak 1 day. Best streak 6 days." src="./assets/raya/log.svg"></picture></a>
+<a href="https://github.com/RayaSatriatama?tab=overview"><picture><source media="(max-width: 767px)" srcset="./assets/raya/log-mobile.svg"><img alt="26 weeks · 194 contributions in 365 days. Current streak 1 day. Best streak 6 days." src="./assets/raya/log.svg"></picture></a>
