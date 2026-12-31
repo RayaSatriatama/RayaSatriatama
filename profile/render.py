@@ -195,7 +195,6 @@ def main(data):
            '## Skill Universe',picture('universe','Languages in orbit from public non-fork repository bytes; selected tools — '+', '.join(STACK[5:])),
            '## Moons' if cards else '', '<p align="center">'+' '.join(cards)+'</p>' if cards else '',
            '## Repo Galaxy',
-           f'[{len(repos)} public repos (excluding forks) · {sum(r["stars"] for r in repos.values())} stars ↗]({HOME}?tab=repositories)',
            picture('galaxy',', '.join(f'{k} {v:.0f}%' for k,v in langs),HOME+'?tab=repositories'),
            '## Orbit Log',picture('log','26 weeks · '+summary,HOME+'?tab=overview')]
     readme='\n\n'.join(p for p in parts if p)+'\n'
