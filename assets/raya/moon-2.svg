@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="198" height="144" viewBox="0 0 420 306" role="img"><title>Wazuh MCP</title><style>@media (prefers-reduced-motion:no-preference){
+@keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+@keyframes drift{50%{transform:translate(10px,-12px)}}
+@keyframes pulse{0%,100%{opacity:.23;transform:scale(.77)}47%{opacity:1;transform:scale(1.12)}}
+@keyframes twinkle{50%{opacity:.35}}
+@keyframes bar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes show{from{opacity:.32}to{opacity:1}}
+.tw:nth-child(3n){animation:twinkle 5s ease-in-out infinite}
+.spin{animation:spin 180s linear infinite}
+.drifting{animation:drift 8s ease-in-out infinite}
+.scan{animation:spin 16s linear infinite}
+}</style><rect width="420" height="306" fill="#0b122b"/><defs><linearGradient id="p4s3sun" x2=".25" y2="1"><stop stop-color="#ffc179"/><stop offset=".44" stop-color="#ff602c"/><stop offset="1" stop-color="#ca2442"/></linearGradient></defs><rect x="0" y="0" width="420" height="192" fill="#ff6338"/><circle cx="210" cy="96" r="29" fill="none" stroke="#0b122b" stroke-width="2"/><circle cx="210" cy="96" r="53" fill="none" stroke="#0b122b" stroke-width="2"/><circle cx="210" cy="96" r="78" fill="none" stroke="#0b122b" stroke-width="2"/><path d="M114 96H306M210 5V187" fill="none" stroke="#0b122b" stroke-width="2"/><circle cx="250" cy="64" r="8" fill="#fff3da" /><circle cx="167" cy="108" r="6" fill="#0b122b" /><g transform="translate(210 96)" class=""><g transform="" class="scan"><path d="M0 0V-78A78 78 0 0 1 65 -43Z" fill="#0b122b"/></g></g><path d="M377 41l20 -20m-19 0h19v19" fill="none" stroke="#0b122b" stroke-width="3"/><text x="0" y="242" font-family="Arial, sans-serif" font-weight="600" font-size="36" text-anchor="start" fill="#fff3da">Wazuh MCP</text><text x="0" y="284" font-family="Arial, sans-serif" font-weight="400" font-size="29" text-anchor="start" fill="#83baff">Security automation</text></svg>

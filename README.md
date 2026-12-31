@@ -1,56 +1,23 @@
-[![Mohammad Raya Satriatama — AI Engineering and Data Science](./assets/solar-cut.svg)](https://alikakafruits.my.canva.site/raya-satriatama-portofolio)
-
-I work on speech recognition, retrieval-augmented generation, and security automation.
+<a href="https://github.com/RayaSatriatama"><picture><source media="(max-width: 767px)" srcset="./assets/raya/header-mobile.svg"><img alt="Raya Satriatama — AI Engineering / Data Science" src="./assets/raya/header.svg"></picture></a>
 
 [Portfolio](https://alikakafruits.my.canva.site/raya-satriatama-portofolio) · [LinkedIn](https://linkedin.com/in/rayasatriatama/) · [Kaggle](https://www.kaggle.com/mrayasatriatama) · [Email](mailto:rayasatriatama5@gmail.com)
 
-[![GitHub stats — stars, contributions, repositories and followers](https://www.gitskins.com/api/section/stats?username=rayasatriatama&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F115871549%3Fv%3D4&v=recruiter-stats-1&mode=dark)](https://github.com/RayaSatriatama?tab=repositories)
+## Skill Universe
 
-[![Skill universe — Python, JavaScript, TypeScript, SQL, C/C++, Go and R](./assets/orbital-index.svg)](#skill-universe)
+<picture><source media="(max-width: 767px)" srcset="./assets/raya/universe-mobile.svg"><img alt="Languages in orbit and tools — Jupyter Notebook, C++, Python, TypeScript, Go, SQL, PyTorch, FastAPI, PostgreSQL, Docker" src="./assets/raya/universe.svg"></picture>
 
-### Skill universe
+## Moons
 
-`Python` · `SQL` · `PyTorch` · `FastAPI` · `PostgreSQL` · `Docker`
+<p align="center"><a href="https://github.com/RayaSatriatama/thesis_result"><picture><source media="(max-width: 767px)" srcset="./assets/raya/moon-1-mobile.svg"><img alt="Agentic AI + LightRAG — Bilingual storytelling" src="./assets/raya/moon-1.svg"></picture></a> <a href="https://github.com/RayaSatriatama/wazuh-mcp-server"><picture><source media="(max-width: 767px)" srcset="./assets/raya/moon-2-mobile.svg"><img alt="Wazuh MCP — Security automation" src="./assets/raya/moon-2.svg"></picture></a> <a href="https://github.com/RayaSatriatama/Dicoding-GenAI-WebApps"><picture><source media="(max-width: 767px)" srcset="./assets/raya/moon-3-mobile.svg"><img alt="Dicoding GenAI — AI study tools" src="./assets/raya/moon-3.svg"></picture></a> <a href="https://github.com/RayaSatriatama/IoT-Trashcan"><picture><source media="(max-width: 767px)" srcset="./assets/raya/moon-4-mobile.svg"><img alt="IoT Trashcan — Sensor data &amp; fuzzy logic" src="./assets/raya/moon-4.svg"></picture></a></p>
 
-<details>
-<summary><b>Python</b> · AI, machine learning &amp; data</summary>
+## Repo Galaxy
 
-TensorFlow, PyTorch, Pandas, scikit-learn, LightRAG, LangChain, and MCP.
+[20 public repos · 6 stars ↗](https://github.com/RayaSatriatama?tab=repositories)
 
-[Agentic AI + LightRAG](https://github.com/RayaSatriatama/thesis_result) · [Wazuh MCP Server](https://github.com/RayaSatriatama/wazuh-mcp-server) · [E-Commerce Data Analysis](https://github.com/RayaSatriatama/E-Commerce_Public_Data_Analysis_Project)
+<a href="https://github.com/RayaSatriatama?tab=repositories"><picture><source media="(max-width: 767px)" srcset="./assets/raya/galaxy-mobile.svg"><img alt="Jupyter Notebook 48%, C++ 17%, Python 12%, TypeScript 7%, Go 4%" src="./assets/raya/galaxy.svg"></picture></a>
 
-</details>
-<details>
-<summary><b>JavaScript / TypeScript</b> · Applications</summary>
+## Orbit Log
 
-React, Next.js, Vite, web interfaces, API integration, and application tooling.
+<a href="https://github.com/RayaSatriatama?tab=overview"><picture><source media="(max-width: 767px)" srcset="./assets/raya/log-mobile.svg"><img alt="26 weeks · 184 contributions in 365 days. Current streak 1 days. Best streak 6 days." src="./assets/raya/log.svg"></picture></a>
 
-[Dicoding GenAI WebApps](https://github.com/RayaSatriatama/Dicoding-GenAI-WebApps)
-
-</details>
-<details>
-<summary><b>SQL</b> · Data systems</summary>
-
-PostgreSQL, SQLite, ClickHouse, database design, analytical queries, and data integration.
-
-</details>
-<details>
-<summary><b>C / C++</b> · Edge computing &amp; IoT</summary>
-
-ESP32, Arduino, embedded firmware, sensor systems, and industrial automation.
-
-[IoT Smart Bin](https://github.com/RayaSatriatama/IoT-Trashcan) · SIGNOVA Smart Glove
-
-</details>
-<details>
-<summary><b>Go</b> · Backend systems</summary>
-
-I use Go alongside Python and TypeScript for backend services and APIs.
-
-</details>
-<details>
-<summary><b>R</b> · Statistical analysis</summary>
-
-Statistical analysis and data exploration alongside Python and SQL.
-
-</details>
+<sub>[@RayaSatriatama](https://github.com/RayaSatriatama) · 31 Dec 2026 UTC</sub>
