@@ -1,4 +1,4 @@
-"""Collect only public GitHub data, using the repository-scoped Actions token."""
+"""Collect public GitHub metadata using the repository-scoped token."""
 from collections import Counter
 from datetime import datetime, timezone, timedelta
 import json
@@ -20,14 +20,19 @@ def collect():
     date = datetime.now(timezone.utc).date()
     repos = {}
     languages = Counter()
+    public_count = 0
     page = 1
     while True:
         batch = github(f'users/{USER}/repos?type=owner&sort=full_name&per_page=100&page={page}')
         for repo in batch:
             name = repo['name']
-            if repo['private'] or repo['fork'] or repo['owner']['login'] != USER or name in repos:
+            if repo['private'] or repo.get('visibility','public') != 'public' or repo['owner']['login'].casefold() != USER.casefold():
                 continue
-            repos[name] = {'stars': repo['stargazers_count'], 'language': repo['language']}
+            public_count += 1
+            if repo['fork'] or name in repos:
+                continue
+            repos[name] = {'stars': repo['stargazers_count'], 'language': repo['language'],
+                           'forks': repo['forks_count'], 'public': True}
             if name.casefold() != USER.casefold():
                 languages.update(github(f'repos/{USER}/{quote(name)}/languages'))
         if len(batch) < 100:
@@ -36,6 +41,7 @@ def collect():
     query = '''{user(login:"RayaSatriatama"){contributionsCollection{
       contributionCalendar{weeks{contributionDays{date contributionCount}}}
     }}}'''
+    counts = {'public': public_count}
     response = github('graphql',query)
     if response.get('errors'):
         raise RuntimeError('Incomplete contribution calendar')
@@ -45,7 +51,7 @@ def collect():
     daily = [calendar[(date-timedelta(days=i)).isoformat()] for i in reversed(range(365))]
     if USER not in repos or not sum(languages.values()) or min(daily)<0:
         raise ValueError('Incomplete public data, keeping previous render')
-    return dict(date=date.isoformat(),repos=repos,bytes=dict(languages),daily=daily)
+    return dict(date=date.isoformat(),repos=repos,bytes=dict(languages),daily=daily,counts=counts,calendar_scope='public profile API')
 
 if __name__ == '__main__':
     data=collect()

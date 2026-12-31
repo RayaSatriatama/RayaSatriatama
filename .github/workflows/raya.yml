@@ -1,7 +1,7 @@
 name: Refresh Raya profile
 on:
   schedule:
-    - cron: '17 1,7,13,19 * * *'
+    - cron: '2-57/5 * * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -25,7 +25,7 @@ jobs:
         run: python3 profile/render.py
       - name: Commit only verified artwork and README
         run: |
-          git add README.md assets/raya/*.svg
+          git add -A README.md assets/raya
           git diff --cached --quiet && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

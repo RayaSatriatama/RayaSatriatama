@@ -85,15 +85,16 @@ def universe(langs,day):
         css+=f'.comet{j}{{animation:flight {16*len(pool)}s linear {j*16-3}s infinite}}'
     if pool:
         css+='@keyframes flight{0%{transform:translate(-170px,60px);opacity:1}'+str(100/len(pool))+'%{transform:translate(1370px,290px);opacity:1}'+str(100/len(pool)+.01)+'%,100%{transform:translate(1370px,290px);opacity:0}}'
+    stack=list(dict.fromkeys([lang for lang,_ in langs]+[tool for tool in STACK[5:]]))
     for mobile in [False,True]:
         suffix='-mobile' if mobile else ''
         columns=5 if mobile else 10
-        for j,name in enumerate(STACK):
+        row=''
+        for j,name in enumerate(stack):
             size=83 if mobile else 46
             tint=['#ff884d',W,B,'#729bff',Y,Y,'#ff8059','#73dbd0','#a2c8ff','#69baff'][j]
-            if not j: row=''
             row+=group(icon(name,size,tint),f'translate({(j%columns+.5)*1200/columns} {555+j//columns*125})')
-        save('universe'+suffix,1200,760 if mobile else 620,art+row,'Skill Universe · '+', '.join(STACK),css)
+        save('universe'+suffix,1200,760 if mobile else 620,art+row,'Skill Universe · '+', '.join(stack),css)
 def galaxy(repos,langs):
     ordered=sorted(repos,key=lambda k:(-repos[k]['stars'],k not in PROJECTS,k.lower()))
     positions=[(107,30),(-119,53),(-77,-82),(166,-90),(-133,-13),(123,-43),(-38,65),(-126,-51),(165,32),(-171,38),(83,-95),(86,128),(-186,-58),(220,-25),(-160,157),(-4,-155),(231,48),(-265,5),(195,-102),(-13,150)]
@@ -166,6 +167,7 @@ def main(data):
     OUT.mkdir(parents=True,exist_ok=True)
     day=date.fromisoformat(data['date'])
     repos=data['repos']
+    assert all(info.get('public') is True for info in repos.values()), 'Non-public or unverified repo input'
     total=sum(data['bytes'].values())
     assert total>0 and repos
     langs=[(k,100*v/total) for k,v in sorted(data['bytes'].items(),key=lambda x:(-x[1],x[0]))[:5]]
@@ -177,24 +179,33 @@ def main(data):
     cards=[]
     for i,(name,(title,caption)) in enumerate(PROJECTS.items()):
         if name not in repos:continue
+        info=repos[name]
+        lang=info['language'] or 'No language'
+        caption=f'{lang} · ★ {info["stars"]} · Forks {info["forks"]}'
         key='moon-'+str(i+1)
         for mobile in [False,True]:
-            copy=text(0,242,title,36 if len(title)<18 else 33)+text(0,284,caption,29,B,'start',400)
+            copy=text(0,242,title,36 if len(title)<18 else 33)+text(0,284,caption,min(29, int(660/len(caption))),B,'start',400)
             save(key+('-mobile' if mobile else ''),420,306,ART[name]+copy,title,width=136 if mobile else 198)
-        cards.append(picture(key,title+' — '+caption,HOME+'/'+name))
+        cards.append(picture(key,name+' — '+caption,HOME+'/'+name))
     links='[Portfolio](https://alikakafruits.my.canva.site/raya-satriatama-portofolio) · [LinkedIn](https://linkedin.com/in/rayasatriatama/) · [Kaggle](https://www.kaggle.com/mrayasatriatama) · [Email](mailto:rayasatriatama5@gmail.com)'
+    counts=data['counts']
+    account=f'{counts["public"]} public repos (all)'
     parts=[picture('header','Raya Satriatama — AI Engineering / Data Science',HOME),links,
-           '## Skill Universe',picture('universe','Languages in orbit and tools — '+', '.join(STACK)),
+           '## Skill Universe',picture('universe','Languages in orbit from public non-fork repository bytes; selected tools — '+', '.join(STACK[5:])),
            '## Moons' if cards else '', '<p align="center">'+' '.join(cards)+'</p>' if cards else '',
            '## Repo Galaxy',
            f'[{len(repos)} public repos (excluding forks) · {sum(r["stars"] for r in repos.values())} stars ↗]({HOME}?tab=repositories)',
            picture('galaxy',', '.join(f'{k} {v:.0f}%' for k,v in langs),HOME+'?tab=repositories'),
            '## Orbit Log',picture('log','26 weeks · '+summary,HOME+'?tab=overview'),
-           f'<sub>[@RayaSatriatama]({HOME}) · {day:%d %b %Y} UTC</sub>']
+           f'<sub>{account} · Calendar: {data["calendar_scope"]} · [Refresh every 5 min]({HOME}/RayaSatriatama/actions) · {day:%d %b %Y} UTC</sub>']
     readme='\n\n'.join(p for p in parts if p)+'\n'
     for path in re.findall(r'(?:srcset|src)="([^"]+)"',readme):assert Path(path).is_file()
     assert len(re.findall('class="aura', (OUT/'galaxy.svg').read_text()))==len(repos)
     assert 'gitskins.com' not in readme.lower()
+    # Remove current-branch cards no longer present in the verified public set.
+    for asset in OUT.glob('moon-*.svg'):
+        if './'+asset.as_posix() not in readme:
+            asset.unlink()
     print(summary, 'Moons:',len(cards),'languages:',langs)
     Path('README.md').write_text(readme)
 
