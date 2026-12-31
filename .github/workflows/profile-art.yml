@@ -1,0 +1,32 @@
+name: Refresh profile artwork
+on:
+  schedule:
+    - cron: '23 1,13 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['profile/**', '.github/workflows/profile-art.yml']
+permissions:
+  contents: write
+concurrency:
+  group: profile-art
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read public GitHub data and render all three views
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 profile/build.py
+      - name: Check links and publish changed artwork
+        run: |
+          python3 profile/check.py
+          git add README.md views/art/*.svg views/{now-streaming,solar-system,repo-galaxy}.md
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh public profile data and SVGs'
+          git push
