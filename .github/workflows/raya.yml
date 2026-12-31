@@ -1,0 +1,33 @@
+name: Refresh Raya profile
+on:
+  schedule:
+    - cron: '17 1,7,13,19 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['profile/**', '.github/workflows/raya.yml']
+permissions:
+  contents: write
+concurrency:
+  group: raya-profile
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read GitHub REST and GraphQL
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 profile/collect.py
+      - name: Render and validate profile
+        run: python3 profile/render.py
+      - name: Commit only verified artwork and README
+        run: |
+          git add README.md assets/raya/*.svg
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update profile from public GitHub activity'
+          git push
